@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>App Ejercicios </string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* General */
+QMainWindow {
+    background-color: #f4f8f6;
+    font-family: &quot;Segoe UI&quot;, &quot;Arial&quot;;
+    font-size: 18pt;
+}
+
+/* Menubar */
+QMenuBar {
+    background-color: #dbeee6;
+    color: #2f4f4f;
+    padding: 6px;
+    border: none;
+}
+
+QMenuBar::item {
+    background: transparent;
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+QMenuBar::item:selected {
+    background-color: #b7e4d4;
+    color: #1e3d34;
+}
+
+/* Menús desplegables */
+QMenu {
+    background-color: #ffffff;
+    border: 1px solid #cde5db;
+    padding: 8px;
+}
+
+QMenu::item {
+    padding: 8px 16px;
+    border-radius: 6px;
+    color: #2f4f4f;
+}
+
+QMenu::item:selected {
+    background-color: #b7e4d4;
+    color: #1e3d34;
+}
+
+/* Acciones (QAction dentro de QMenu) */
+QMenu::separator {
+    height: 1px;
+    background: #cde5db;
+    margin: 6px 0;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuEjercicios">
+    <property name="title">
+     <string>Ejercicios</string>
+    </property>
+    <addaction name="actionCalculadora_2"/>
+    <addaction name="separator"/>
+    <addaction name="actionsalir"/>
+   </widget>
+   <addaction name="menuEjercicios"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionsalir">
+   <property name="text">
+    <string>Salir</string>
+   </property>
+  </action>
+  <action name="actionCalculadora_2">
+   <property name="text">
+    <string>Calculadora</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
